@@ -1,0 +1,54 @@
+{
+    "preload": {
+        "files": [
+            {
+                "url": "assets/bg_1_1.png",
+                "type": "image",
+                "key": "bg_1_1"
+            },
+            {
+                "url": "assets/bg_1_1 (1).png",
+                "type": "image",
+                "key": "bg_1_1 (1)"
+            },
+            {
+                "url": "assets/logo.png",
+                "type": "image",
+                "key": "logo"
+            },
+            {
+                "url": "assets/sprite_totem.png",
+                "type": "image",
+                "key": "sprite_totem"
+            },
+            {
+                "url": "assets/sprite_golem.png",
+                "type": "image",
+                "key": "sprite_golem"
+            },
+            {
+                "url": "assets/sprite_slime.png",
+                "type": "image",
+                "key": "sprite_slime"
+            },
+            {
+                "url": "assets/sprite_imp.png",
+                "type": "image",
+                "key": "sprite_imp"
+            },
+            {
+                "url": "assets/star.png",
+                "type": "image",
+                "key": "star"
+            }
+        ]
+    },
+    "meta": {
+        "app": "Phaser Editor 2D - Asset Pack Editor",
+        "contentType": "phasereditor2d.pack.core.AssetContentType",
+        "url": "https://phasereditor2d.com",
+        "version": 2,
+        "showAllFilesInBlocks": false,
+        "visible": true
+    }
+}

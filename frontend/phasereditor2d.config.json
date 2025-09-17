@@ -1,0 +1,8 @@
+{
+    "plugins": [],
+    "scripts": [],
+    "skip": [
+        "dist"
+    ],
+    "playUrl": "http://217.154.124.81:80"
+}

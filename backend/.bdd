@@ -1,0 +1,46 @@
+
+-- Schema complet mis à jour :
+CREATE TABLE Users (
+    id SERIAL PRIMARY KEY,
+    mail TEXT UNIQUE NOT NULL,
+    mdp TEXT NOT NULL,
+    admin BOOLEAN DEFAULT FALSE,
+    partie_en_cours BOOLEAN DEFAULT FALSE,
+    banned BOOLEAN DEFAULT FALSE
+);
+
+CREATE TABLE Sort (
+    id SERIAL PRIMARY KEY,
+    nom TEXT NOT NULL,
+    element TEXT,
+    degats INTEGER,
+    description TEXT,
+    effet TEXT
+);
+
+CREATE TABLE Deck (
+    id SERIAL PRIMARY KEY
+);
+
+-- Table pivot entre Deck et Sort : pour stocker jusqu'à 20 sorts par deck
+CREATE TABLE Deck_Sort (
+    deck_id INTEGER REFERENCES Deck(id) ON DELETE CASCADE,
+    sort_id INTEGER REFERENCES Sort(id) ON DELETE CASCADE,
+    PRIMARY KEY (deck_id, sort_id)
+);
+
+CREATE TABLE Current_Game (
+    id SERIAL PRIMARY KEY,
+    joueur_id INTEGER REFERENCES Users(id) ON DELETE CASCADE,
+    deck_id INTEGER REFERENCES Deck(id) ON DELETE SET NULL
+);
+
+CREATE TABLE Stats (
+    id SERIAL PRIMARY KEY,
+    joueur_id INTEGER REFERENCES Users(id) ON DELETE CASCADE,
+    nombre_parties INTEGER DEFAULT 0,
+    meilleur_score INTEGER DEFAULT 0,
+    score_moyen INTEGER DEFAULT 0
+);
+
+CREATE EXTENSION IF NOT EXISTS pgcrypto;

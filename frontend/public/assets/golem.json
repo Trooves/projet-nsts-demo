@@ -1,0 +1,82 @@
+{ "frames": [
+   {
+    "filename": "0",
+    "frame": { "x": 0, "y": 0, "w": 46, "h": 49 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 46, "h": 49 },
+    "sourceSize": { "w": 46, "h": 49 },
+    "duration": 100
+   },
+   {
+    "filename": "1",
+    "frame": { "x": 46, "y": 0, "w": 46, "h": 49 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 46, "h": 49 },
+    "sourceSize": { "w": 46, "h": 49 },
+    "duration": 100
+   },
+   {
+    "filename": "2",
+    "frame": { "x": 92, "y": 0, "w": 46, "h": 49 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 46, "h": 49 },
+    "sourceSize": { "w": 46, "h": 49 },
+    "duration": 100
+   },
+   {
+    "filename": "3",
+    "frame": { "x": 138, "y": 0, "w": 46, "h": 49 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 46, "h": 49 },
+    "sourceSize": { "w": 46, "h": 49 },
+    "duration": 100
+   },
+   {
+    "filename": "4",
+    "frame": { "x": 184, "y": 0, "w": 46, "h": 49 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 46, "h": 49 },
+    "sourceSize": { "w": 46, "h": 49 },
+    "duration": 100
+   },
+   {
+    "filename": "5",
+    "frame": { "x": 230, "y": 0, "w": 46, "h": 49 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 46, "h": 49 },
+    "sourceSize": { "w": 46, "h": 49 },
+    "duration": 100
+   },
+   {
+    "filename": "6",
+    "frame": { "x": 276, "y": 0, "w": 46, "h": 49 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 46, "h": 49 },
+    "sourceSize": { "w": 46, "h": 49 },
+    "duration": 100
+   }
+ ],
+ "meta": {
+  "app": "https://github.com/LibreSprite/LibreSprite/",
+  "version": "1.1-dev",
+  "image": "C:\\Users\\bapti\\Downloads\\asperite_sprites\\golem.png",
+  "format": "RGBA8888",
+  "size": { "w": 322, "h": 49 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "Golem_Idle", "from": 0, "to": 1, "direction": "forward" },
+   { "name": "Golem_Attack", "from": 2, "to": 3, "direction": "forward" },
+   { "name": "Golem_Hurt", "from": 4, "to": 6, "direction": "forward" }
+  ],
+  "layers": [
+   { "name": "Layer 1", "opacity": 255, "blendMode": "normal" }
+  ]
+ }
+}

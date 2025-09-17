@@ -1,0 +1,82 @@
+{ "frames": [
+   {
+    "filename": "0",
+    "frame": { "x": 0, "y": 0, "w": 30, "h": 42 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 42 },
+    "sourceSize": { "w": 30, "h": 42 },
+    "duration": 100
+   },
+   {
+    "filename": "1",
+    "frame": { "x": 30, "y": 0, "w": 30, "h": 42 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 42 },
+    "sourceSize": { "w": 30, "h": 42 },
+    "duration": 100
+   },
+   {
+    "filename": "2",
+    "frame": { "x": 60, "y": 0, "w": 30, "h": 42 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 42 },
+    "sourceSize": { "w": 30, "h": 42 },
+    "duration": 250
+   },
+   {
+    "filename": "3",
+    "frame": { "x": 90, "y": 0, "w": 30, "h": 42 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 42 },
+    "sourceSize": { "w": 30, "h": 42 },
+    "duration": 250
+   },
+   {
+    "filename": "4",
+    "frame": { "x": 120, "y": 0, "w": 30, "h": 42 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 42 },
+    "sourceSize": { "w": 30, "h": 42 },
+    "duration": 100
+   },
+   {
+    "filename": "5",
+    "frame": { "x": 150, "y": 0, "w": 30, "h": 42 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 42 },
+    "sourceSize": { "w": 30, "h": 42 },
+    "duration": 100
+   },
+   {
+    "filename": "6",
+    "frame": { "x": 180, "y": 0, "w": 30, "h": 42 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 42 },
+    "sourceSize": { "w": 30, "h": 42 },
+    "duration": 100
+   }
+ ],
+ "meta": {
+  "app": "https://github.com/LibreSprite/LibreSprite/",
+  "version": "1.1-dev",
+  "image": "C:\\Users\\bapti\\Downloads\\asperite_sprites\\totem.png",
+  "format": "RGBA8888",
+  "size": { "w": 210, "h": 42 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "Totem_Idle", "from": 0, "to": 1, "direction": "forward" },
+   { "name": "Totem_Attack", "from": 2, "to": 3, "direction": "forward" },
+   { "name": "Totem_Hurt", "from": 4, "to": 6, "direction": "forward" }
+  ],
+  "layers": [
+   { "name": "Layer 1", "opacity": 255, "blendMode": "normal" }
+  ]
+ }
+}

@@ -1,0 +1,82 @@
+{ "frames": [
+   {
+    "filename": "0",
+    "frame": { "x": 0, "y": 0, "w": 54, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 54, "h": 45 },
+    "sourceSize": { "w": 54, "h": 45 },
+    "duration": 100
+   },
+   {
+    "filename": "1",
+    "frame": { "x": 54, "y": 0, "w": 54, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 54, "h": 45 },
+    "sourceSize": { "w": 54, "h": 45 },
+    "duration": 100
+   },
+   {
+    "filename": "2",
+    "frame": { "x": 108, "y": 0, "w": 54, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 54, "h": 45 },
+    "sourceSize": { "w": 54, "h": 45 },
+    "duration": 100
+   },
+   {
+    "filename": "3",
+    "frame": { "x": 162, "y": 0, "w": 54, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 54, "h": 45 },
+    "sourceSize": { "w": 54, "h": 45 },
+    "duration": 250
+   },
+   {
+    "filename": "4",
+    "frame": { "x": 216, "y": 0, "w": 54, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 54, "h": 45 },
+    "sourceSize": { "w": 54, "h": 45 },
+    "duration": 100
+   },
+   {
+    "filename": "5",
+    "frame": { "x": 270, "y": 0, "w": 54, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 54, "h": 45 },
+    "sourceSize": { "w": 54, "h": 45 },
+    "duration": 100
+   },
+   {
+    "filename": "6",
+    "frame": { "x": 324, "y": 0, "w": 54, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 54, "h": 45 },
+    "sourceSize": { "w": 54, "h": 45 },
+    "duration": 100
+   }
+ ],
+ "meta": {
+  "app": "https://github.com/LibreSprite/LibreSprite/",
+  "version": "1.1-dev",
+  "image": "C:\\Users\\bapti\\Downloads\\asperite_sprites\\imp.png",
+  "format": "RGBA8888",
+  "size": { "w": 378, "h": 45 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "Imp_Idle", "from": 0, "to": 1, "direction": "forward" },
+   { "name": "Imp_Attack", "from": 2, "to": 3, "direction": "forward" },
+   { "name": "Imp_Hurt", "from": 4, "to": 6, "direction": "forward" }
+  ],
+  "layers": [
+   { "name": "Layer 1", "opacity": 255, "blendMode": "normal" }
+  ]
+ }
+}
